@@ -2,7 +2,7 @@
 
 Projeto de jogo estilo arcade desenvolvido em C utilizando a biblioteca [Raylib](https://www.raylib.com/), inspirado no clássico Mario Bros.
 
-Estudantes: Leticia Arseno e Rhana Schmitz (599812)
+Estudantes: Leticia Arseno (609585) e Rhana Schmitz (599812)
 
 ## Funcionalidades
 - **Sistema de Fases:** Carregamento dinâmico de mapas através de arquivos de texto (`fase1.txt`, `fase2.txt`, etc.).

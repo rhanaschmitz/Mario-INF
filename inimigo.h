@@ -7,7 +7,7 @@ typedef struct {
     float x, y;
     float velocidadeX;
     int ativo;       // 1 se vivo, 0 se morto
-    int vulneravel;  // 1 se vulnerável (modo vulnerável periódico)
+    int vulneravel;  // 1 se vulnerável (modo vulnerável)
 } Inimigo;
 
 #define MAX_INIMIGOS 10
